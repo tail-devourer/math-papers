@@ -1,0 +1,44 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\begin{document}
+	\section{Problem}
+	Solve \(x^x = 49\) for \(x > 0\).
+	\section{Solution}
+	Since \(x > 0\) and \(x \neq 1\),
+	
+	\[
+	x^x = 49
+	\quad\Longrightarrow\quad
+	x = \log_x 49 = \frac{\ln 49}{\ln x}
+	\]
+	\newline
+	Hence,
+	
+	\[
+	x \ln x = \ln 49
+	\]
+	\newline
+	Let \(y = \ln x\), so that \(x = e^y\). Then,
+	
+	\[
+	e^y y = \ln 49
+	\]
+	\newline
+	By the definition of Lambert \(W\)-function,
+	
+	\[
+	{W(z)} e^{W(z)} = z
+	\]
+	\newline
+	Thus,
+	
+	\[
+	y = {W_0(\ln 49)}
+	\]
+	\newline
+	Therefore,
+	
+	\[
+	x = e^y = \frac{\ln 49}{y} = \frac{\ln 49}{W_0(\ln 49)} = \frac{3.8918\ldots}{1.1872\ldots} \approx 3.2781
+	\]
+\end{document}
